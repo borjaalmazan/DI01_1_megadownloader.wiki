@@ -23,7 +23,7 @@ Key features include:
 
 To use the application, we recommend following this order. Click the links to visit each section:
 
-1. **[[Installation and Setup|Instalacion]]**: Learn how to install external tools (`yt-dlp` and `FFmpeg`) and launch the app for the first time.
-2. **[[Usage Guide|Guia_uso]]**: A step-by-step tutorial to do your first download.
-3. **[[Media Management|Gestion_Media]]**: Discover how to organize, play, and delete your downloaded files.
-4. **[[Troubleshooting|Solucion_errores]]**: Answers to the common issues.
+1. **[[Installation and Setup|Installation]]**: Learn how to install external tools (`yt-dlp` and `FFmpeg`) and launch the app for the first time.
+2. **[[Usage Guide|User Guide]]**: A step-by-step tutorial to do your first download.
+3. **[[Media Management|Manage Media]]**: Discover how to organize, play, and delete your downloaded files.
+4. **[[Troubleshooting|Troubleshooting]]**: Answers to the common issues.
