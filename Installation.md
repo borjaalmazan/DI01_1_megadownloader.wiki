@@ -69,4 +69,4 @@ The first time you log in, the application will ask you to specify where you sav
 
 **That's all** Your application is now fully configured.
 
-**Next step** Move on to the **[[User Guide|User_guide]]** to do your first download.
+**Next step** Move on to the **[[User Guide|User Guide]]** to do your first download.
