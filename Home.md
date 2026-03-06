@@ -4,7 +4,7 @@ Welcome to  user manual for **MEGADOWNLOADER 1.0**.
 
 This application has been designed to **download videos and extract audio (MP3) from YouTube quickly and easily, featuring an intuitive graphical interface**. It utilizes the `yt-dlp` and `FFmpeg` tools.
 
-<img width="650" height="500" alt="login" src="https://github.com/user-attachments/assets/2dfb5a16-3989-4b40-9f48-09355def9443" />
+<img width="700" height="616" alt="main" src="https://github.com/user-attachments/assets/f09382ae-53be-4748-ba7e-0a53b40249fe" />
 
 
 ## What can you do with MEGADOWNLOADER?
