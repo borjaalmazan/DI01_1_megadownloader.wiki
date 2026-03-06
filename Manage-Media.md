@@ -25,7 +25,7 @@ By **right-clicking** on any media file, a pop-up menu will appear with the foll
 * **Delete:** Deletes the local file.
 ---
 
-**Next Step** If you encounter any issues during setup or use, please check our **[[🛠️ Troubleshooting|Solucion_errores]]** section.
+**Next Step** If you encounter any issues during setup or use, please check our **[[Troubleshooting|Troubleshooting]]** section.
 
 ---
 [[Back to Usage Guide|User Guide]] | [[Back to Home|Home]]
