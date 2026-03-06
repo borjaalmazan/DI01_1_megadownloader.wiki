@@ -21,4 +21,4 @@ In the main panel, you will find the following controls:
 
 
 ---
-[[Go to Media Management|Gestion-Media]] | [[Back to Home|Home]]
+[[Go to Media Management|Manage Media]] | [[Back to Home|Home]]
